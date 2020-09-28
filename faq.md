@@ -4,6 +4,10 @@
 
 **A:** You need to install three Python modules: `crcmod`, `pyserial`, and `flask`. The easiest way to do this is using the `pip` command; make sure you install this along with Python 3.
 
+    pip install crcmod
+    pip install pyserial
+    pip install flask
+
 -----
 
 **Q:** Why doesn't anything appear on the virtual programmer screen?
