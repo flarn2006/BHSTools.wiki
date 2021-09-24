@@ -30,7 +30,7 @@ Next, click "ESC." until you're back at Advanced Menu. (If you go back too far, 
 
 The good news is, the same command the server used to enable it can also be used to disable it, and you can send this command yourself using `command.py`. To do so, connect your PC to the panel just like you would normally, and run:
 
-    command.py PORT 6 0
+    command.py PORT 6 00
 
 Replace `PORT` with the appropriate serial port, and make sure `s3121.py` is **not** running when using `command.py`, as it may interfere.
 
